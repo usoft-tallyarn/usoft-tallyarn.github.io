@@ -46,7 +46,13 @@ Ads keep the app free. There are no full-screen ads while you are counting. You 
 watch a short video in Settings to turn ads off for 24 hours.
 
 **How do I change my ad privacy choices?**
-Open Settings → Ads and privacy → Privacy choices.
+Open Settings → Ads and privacy → Privacy settings. The item is shown where a consent
+choice applies (for example, in the EEA and the UK).
+
+**Does the app send anything about me?**
+Only ads (Google AdMob) and technical error reports (Sentry) use the network. Error
+reports help us fix crashes and never contain your projects, notes or contact details.
+See the [Privacy Policy](privacy.html) for details.
 
 ## Privacy
 
