@@ -4,7 +4,7 @@ title: Privacy Policy — Tallyarn
 
 # Privacy Policy for Tallyarn: Row Counter
 
-**Effective date:** 3 December 2026
+**Effective date:** 22 December 2026
 
 This Privacy Policy explains how the mobile app **Tallyarn: Row Counter** ("Tallyarn",
 "the app") handles information on Android and iOS. The app is developed by **Yevhen Shevchenko**
@@ -65,8 +65,9 @@ Tallyarn shows banner, interstitial (full-screen, only during breaks, never whil
 count) and rewarded ads through Google AdMob, provided by Google LLC / Google Ireland
 Limited. To serve ads, the Google Mobile Ads SDK may collect and process:
 
-- **Device and advertising identifiers:** the Android Advertising ID or, on iOS, the
-  Identifier for Advertisers (IDFA) if you allow tracking, plus the identifier for vendors;
+- **Device and advertising identifiers:** on Android, the Advertising ID and the
+  app set ID (an identifier shared by apps from the same developer); on iOS, the Identifier
+  for Advertisers (IDFA) if you allow tracking, plus the identifier for vendors;
 - **IP address,** which can be used to estimate your approximate location (country or
   city level);
 - **App and ad interaction data:** app launches, ad views, taps and video completions;
