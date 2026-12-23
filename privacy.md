@@ -4,7 +4,7 @@ title: Privacy Policy — Tallyarn
 
 # Privacy Policy for Tallyarn: Row Counter
 
-**Effective date:** 22 December 2026
+**Effective date:** 23 December 2026
 
 This Privacy Policy explains how the mobile app **Tallyarn: Row Counter** ("Tallyarn",
 "the app") handles information on Android and iOS. The app is developed by **Yevhen Shevchenko**
@@ -24,7 +24,8 @@ Contact: [usoft.tallyarn@gmail.com](mailto:usoft.tallyarn@gmail.com)
   item in Settings.
 - When the app runs into an error or crashes, it sends a **technical error report** to
   our error monitoring service **Sentry**. The report does not contain your projects,
-  your name, your IP address or any advertising identifier.
+  your name, your IP address or any advertising identifier. Sentry adds your
+  approximate location (country and city) to it.
 
 ## 1. Data stored on your device
 
@@ -121,9 +122,10 @@ A report contains:
   or to any advertising identifier, and it is reset when you reinstall the app.
 
 The app tells Sentry not to store your IP address, and it removes user details and the
-device name from reports before sending them. Reports never include your project names,
-notes, counter values or backup files. Sentry may also receive the same kind of reports
-while the app is being tested by us.
+device name from reports before sending them. Sentry also keeps your approximate location
+(country and city), worked out from your IP address. Reports never include your project
+names, notes, counter values or backup files. Sentry may also receive the same kind of
+reports while the app is being tested by us.
 
 We use error reports only to keep the app working: to find, understand and fix errors.
 They are not used for advertising, profiling or tracking. The legal basis is our
